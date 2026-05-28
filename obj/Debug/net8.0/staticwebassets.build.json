@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8ivISO0qp3TTcEuUOV+uury39p9eOMx+jVr4YjqJpVg=",
+  "Source": "VoucherAPI",
+  "BasePath": "_content/VoucherAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
